@@ -1,5 +1,3 @@
-# Executive summary 
-
 ### Purpose 
 The purpose of this project was to gather external agency and vendor feedback on how government identifies and evaluates vendors for agile development and human- centered design, and to capture innovative efforts and lessons learned from other agencies.
  
