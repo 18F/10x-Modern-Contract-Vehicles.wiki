@@ -20,9 +20,9 @@ Among the agencies and vendors we spoke to, there is widespread recognition that
 * Government is having success with time & material contracts for agile development paired with post-award management because it increases flexibility.
 
 
-**Some trends stood out to us across all of our research: **
+### Some trends stood out to us across all of our research:
 
-We heard a lot of strong viewpoints based on personal experiences with IT procurements, but found little data to validate or invalidate these views. There is limited evidence of where breakdowns are happening or what practices might be working best, compounded by high variability contract-to-contract when looking at small sample size, making it difficult to draw out any widespread patterns or conclusions. Despite some efforts (Laura Gerhardt’s script, Behavioral Buying 10x, etc), nothing appears to have gotten widespread traction to generate metrics at scale. 
+**We heard a lot of strong viewpoints based on personal experiences with IT procurements, but found little data to validate or invalidate these views.** There is limited evidence of where breakdowns are happening or what practices might be working best, compounded by high variability contract-to-contract when looking at small sample size, making it difficult to draw out any widespread patterns or conclusions. Despite some efforts (Laura Gerhardt’s script, Behavioral Buying 10x, etc), nothing appears to have gotten widespread traction to generate metrics at scale. 
 
 **Second, a “human” factor is missing from many parts of the process**. Communication and collaboration between acquisitions, customers, and vendors at each stage of the process was cited as critically important for iterative, user-centered development, yet traditional procurements mediate person-to-person interaction with formal and often opaque processes. Though done with the intention of reducing risk and ensuring fair competition, these processes frustrate vendors, make it difficult to evaluate vendors on these skills, and may have the unintended side effect of giving preference to vendors who can “game the system” with social engineering, professional proposal writing, or price undercutting.
 
